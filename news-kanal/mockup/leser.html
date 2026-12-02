@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>News-Kanal – Vorschau</title>
+<style>
+:root{
+  --bg:#f6f5f2; --surface:#ffffff; --border:#e7e4dd;
+  --text:#1c1b19; --muted:#6b675f;
+  --accent:#c8901a; --accent-text:#8a5d07; --accent-soft:#fbf1dc;
+  --header:#16161a; --header-text:#ffffff;
+  --shadow:0 1px 2px rgba(20,18,12,.06),0 4px 16px rgba(20,18,12,.06);
+  --wa:#1f9d55;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f0f12; --surface:#1a1a1f; --border:#2a2a31;
+    --text:#f1efea; --muted:#a39f96;
+    --accent:#e7b04a; --accent-text:#f0c46e; --accent-soft:#2b2416;
+    --header:#0a0a0c; --shadow:0 1px 2px rgba(0,0,0,.4);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f0f12; --surface:#1a1a1f; --border:#2a2a31;
+  --text:#f1efea; --muted:#a39f96;
+  --accent:#e7b04a; --accent-text:#f0c46e; --accent-soft:#2b2416;
+  --header:#0a0a0c; --shadow:0 1px 2px rgba(0,0,0,.4);
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);
+  font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+header{position:sticky;top:0;z-index:5;background:var(--header);color:var(--header-text);
+  padding:14px 16px;display:flex;align-items:center;gap:12px;
+  border-bottom:3px solid var(--accent)}
+.logo{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#f3c25a,#b97d0f);
+  display:grid;place-items:center;font-weight:800;color:#1c1405;font-size:18px}
+.brand h1{margin:0;font-size:1.15rem;letter-spacing:.2px}
+.brand p{margin:0;font-size:.8rem;color:#bdb8ad;display:flex;align-items:center;gap:5px}
+main{max-width:680px;margin:0 auto;padding:18px 16px 110px}
+.day{font-size:.78rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;
+  color:var(--muted);margin:22px 4px 10px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:18px;
+  overflow:hidden;box-shadow:var(--shadow);margin-bottom:18px}
+.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--border)}
+.body{padding:16px 18px 18px}
+.meta{display:flex;align-items:center;gap:8px;margin-bottom:8px}
+.pill{font-size:.78rem;font-weight:600;color:var(--accent-text);background:var(--accent-soft);
+  padding:3px 10px;border-radius:999px}
+.new{font-size:.72rem;font-weight:700;color:#1c1405;background:var(--accent);padding:2px 8px;border-radius:999px}
+.card h2{margin:0 0 6px;font-size:1.35rem;line-height:1.25}
+.card p{margin:0;color:var(--text);opacity:.88}
+.more{margin-top:10px;background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--accent-text);cursor:pointer}
+.wa{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(16px + env(safe-area-inset-bottom));
+  background:var(--wa);color:#fff;text-decoration:none;font-weight:600;padding:13px 22px;border-radius:999px;
+  box-shadow:0 6px 20px rgba(0,0,0,.25);display:flex;gap:8px;align-items:center;white-space:nowrap}
+</style>
+</head>
+<body>
+<header>
+  <div class="logo">N</div>
+  <div class="brand">
+    <h1>Dein Kanal-Name</h1>
+    <p><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>Privat &amp; verschlüsselt</p>
+  </div>
+</header>
+
+<main>
+  <div class="day">Heute</div>
+  <article class="card">
+    <img alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 90'><defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='%23f3c25a'/><stop offset='1' stop-color='%237a3e12'/></linearGradient></defs><rect width='160' height='90' fill='url(%23g)'/><circle cx='120' cy='28' r='14' fill='%23fff3' /><path d='M0 70 L40 45 L70 62 L105 38 L160 72 L160 90 L0 90Z' fill='%23000a'/></svg>">
+    <div class="body">
+      <div class="meta"><span class="pill">2. Dez. 2026 · 14:30</span><span class="new">NEU</span></div>
+      <h2>Großes Event am Wochenende</h2>
+      <p>Am Samstag ab 20 Uhr ist es so weit: neue Location, DJ und eine Überraschung für alle, die früh da sind. Alle Infos und der Treffpunkt kommen hier rein.</p>
+      <button class="more">Weiterlesen</button>
+    </div>
+  </article>
+
+  <div class="day">Diese Woche</div>
+  <article class="card">
+    <img alt="" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 160 90'><defs><linearGradient id='g' x1='0' y1='1' x2='1' y2='0'><stop offset='0' stop-color='%23123a4a'/><stop offset='1' stop-color='%2346a3b5'/></linearGradient></defs><rect width='160' height='90' fill='url(%23g)'/><rect x='20' y='22' width='52' height='46' rx='6' fill='%23fff4'/><rect x='84' y='22' width='56' height='8' rx='4' fill='%23fff6'/><rect x='84' y='38' width='40' height='8' rx='4' fill='%23fff4'/></svg>">
+    <div class="body">
+      <div class="meta"><span class="pill">29. Nov. 2026 · 18:05</span></div>
+      <h2>Neue Öffnungszeiten ab Dezember</h2>
+      <p>Ab nächster Woche gelten neue Zeiten. Hier die Übersicht für alle Tage.</p>
+    </div>
+  </article>
+
+  <article class="card">
+    <div class="body">
+      <div class="meta"><span class="pill">27. Nov. 2026 · 09:12</span></div>
+      <h2>Kurz-Info ohne Bild</h2>
+      <p>Auch reine Text-News sehen sauber aus – Bild ist optional.</p>
+    </div>
+  </article>
+</main>
+
+<a class="wa" href="#"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.4.8 3.2.7a2.8 2.8 0 0 0 1.8-1.3 2.3 2.3 0 0 0 .2-1.3c-.1-.1-.3-.2-.5-.3z"/></svg>Fragen? Schreib mir auf WhatsApp</a>
+</body>
+</html>
